@@ -1,0 +1,6 @@
+{
+  "name": "Ironridge Civils",
+  "description": "Civil engineering and heavy construction company delivering roads, bridges, bulk earthworks, utilities, and commercial infrastructure across the region.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
