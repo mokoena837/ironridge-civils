@@ -1,6 +1,6 @@
 # Ironridge Civils
 
-Full-stack website and operations portal for **Ironridge Civils (Pty) Ltd**, a fictional South African civil engineering and heavy construction contractor. Built with a clean charcoal, white, and safety orange design system, South African Rand (ZAR) pricing, and `+27` phone validation throughout.
+Full-stack website and operations portal for **Ironridge Civils (Pty) Ltd**, a fictional South African civil engineering and heavy construction contractor. Built with a clean charcoal, white, and safety orange design system.
 
 ## Tech Stack
 
@@ -52,7 +52,6 @@ Full-stack website and operations portal for **Ironridge Civils (Pty) Ltd**, a f
    ```bash
    npm run dev
    ```
-   The app serves both the frontend and `/api/*` endpoints on `http://localhost:3000`. Sample South African services, projects, news, jobs, and demo submissions are seeded automatically on first load.
 
 ## Production Build & Deployment
 
@@ -61,4 +60,4 @@ npm run build
 NODE_ENV=production npm start
 ```
 
-Set your production `SQL_*`, `ADMIN_EMAILS`, and `VITE_WHATSAPP_NUMBER` environment variables on your host (e.g. Cloud Run, Render, or Railway), and add your deployed domain to **Firebase Auth → Settings → Authorized domains**.
+
